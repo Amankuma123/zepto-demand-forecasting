@@ -1,0 +1,8 @@
+audit_check,result
+Unmatched raw SKU rows,2149
+Exact duplicate rows,50
+Invalid daily units above 1000,12
+Missing raw daily units,242
+Festive weeks in draft baseline,4
+Actual Diwali week in 2024,96
+Draft target week,95
